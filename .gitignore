@@ -1,0 +1,64 @@
+# =========================
+# C / C++ & Embedded Build
+# =========================
+build/
+Build/
+cmake-build-*/
+Debug/
+Release/
+*.o
+*.obj
+*.d
+*.elf
+*.bin
+*.hex
+*.srec
+*.map
+*.lst
+*.su
+*.a
+*.lib
+*.exe
+*.out
+*.dll
+*.so
+compile_commands.json
+
+# =========================
+# STM32CubeMX & IDE Cache
+# =========================
+.mxproject
+*.launch
+.settings/
+.project
+.cproject
+*.bak
+*.tmp
+.vscode/.browse*
+.vscode/ipch/
+.cache/
+.clangd/
+
+# =========================
+# Python Scripts
+# =========================
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# =========================
+# OS Generated
+# =========================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# =========================
+# Personal / Scratch / Third-Party Docs
+# =========================
+docs/*.xlsx
+docs/*.pdf
+test/
+pc_sandbox/leetcode_embedded/

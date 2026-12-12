@@ -1,0 +1,79 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "STM32: Build (Debug)",
+            "type": "shell",
+            "command": "if (-not (Test-Path build\\Debug)) { cmake --preset Debug }; cmake --build --preset Debug",
+            "options": {
+                "cwd": "${workspaceFolder}/firmware",
+                "shell": {
+                    "executable": "powershell.exe",
+                    "args": [
+                        "-NoProfile",
+                        "-Command"
+                    ]
+                }
+            },
+            "problemMatcher": "$gcc",
+            "presentation": {
+                "reveal": "always",
+                "panel": "shared",
+                "clear": true
+            }
+        },
+        {
+            "label": "STM32: Build & Flash (Debug)",
+            "type": "shell",
+            "command": "if (-not (Test-Path build\\Debug)) { cmake --preset Debug }; cmake --build --preset Debug; if ($LASTEXITCODE -eq 0) { & 'C:\\Users\\lyx\\AppData\\Local\\stm32cube\\bundles\\programmer\\2.24.0+st.1\\bin\\STM32_Programmer_CLI.exe' -c port=SWD -w build\\Debug\\firmware.elf -v -rst }",
+            "options": {
+                "cwd": "${workspaceFolder}/firmware",
+                "shell": {
+                    "executable": "powershell.exe",
+                    "args": [
+                        "-NoProfile",
+                        "-Command"
+                    ]
+                }
+            },
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": "$gcc",
+            "presentation": {
+                "reveal": "always",
+                "panel": "shared",
+                "clear": true
+            }
+        },
+        {
+            "label": "Test: RingBuffer (Build & Run)",
+            "type": "shell",
+            "command": "chcp 65001 | Out-Null; [Console]::OutputEncoding = [System.Text.Encoding]::UTF8; gcc -Wall -Wextra -std=c99 -g pc_sandbox/ring_buffer.c pc_sandbox/test_ring_buffer.c -o pc_sandbox/test_rb.exe; if ($LASTEXITCODE -eq 0) { .\\pc_sandbox\\test_rb.exe }",
+            "options": {
+                "cwd": "${workspaceFolder}",
+                "shell": {
+                    "executable": "powershell.exe",
+                    "args": [
+                        "-NoProfile",
+                        "-Command"
+                    ]
+                },
+                "env": {
+                    "PATH": "C:\\Users\\lyx\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin;${env:PATH}"
+                }
+            },
+            "group": {
+                "kind": "build",
+                "isDefault": false
+            },
+            "presentation": {
+                "reveal": "always",
+                "panel": "shared",
+                "clear": true
+            },
+            "problemMatcher": "$gcc"
+        }
+    ]
+}

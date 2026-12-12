@@ -1,0 +1,15 @@
+{
+    "terminal.integrated.env.windows": {
+        "PATH": "C:\\Users\\lyx\\AppData\\Local\\stm32cube\\bundles\\gnu-tools-for-stm32\\14.3.1+st.2\\bin;C:\\Users\\lyx\\AppData\\Local\\stm32cube\\bundles\\gnu-gdb-for-stm32\\14.3.1+st.2\\bin;C:\\Users\\lyx\\AppData\\Local\\stm32cube\\bundles\\stlink-gdbserver\\7.14.0+st.2\\bin;C:\\Users\\lyx\\AppData\\Local\\stm32cube\\bundles\\programmer\\2.23.0\\bin;C:\\Users\\lyx\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin;${env:PATH}"
+    },
+    "cortex-debug.armToolchainPath": "C:/Users/lyx/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin",
+    "cortex-debug.gdbPath": "C:/Users/lyx/AppData/Local/stm32cube/bundles/gnu-gdb-for-stm32/14.3.1+st.2/bin/arm-none-eabi-gdb.exe",
+    "cortex-debug.stlinkPath": "C:/Users/lyx/AppData/Local/stm32cube/bundles/stlink-gdbserver/7.14.0+st.2/bin/ST-LINK_gdbserver.exe",
+    "cortex-debug.stm32cubeprogrammer": "C:/Users/lyx/AppData/Local/stm32cube/bundles/programmer/2.23.0/bin",
+    "C_Cpp.default.cStandard": "c99",
+    "C_Cpp.default.compileCommands": "${workspaceFolder}/firmware/build/Debug/compile_commands.json",
+    "C_Cpp.default.compilerPath": "C:/Users/lyx/AppData/Local/Microsoft/WinGet/Packages/BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe/mingw64/bin/gcc.exe",
+    "files.encoding": "utf8",
+    "files.eol": "\n",
+    "cmake.sourceDirectory": "${workspaceFolder}/firmware"
+}
